@@ -1219,232 +1219,24 @@ button {
   padding-bottom: 1.6rem;
 }
 
-.booker {
-  display: grid;
-  grid-template-columns: minmax(0, 17rem) minmax(0, 1fr);
+.bk-embed {
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 16px;
-  background: var(--bg-2);
+  background: #fff;
 }
 
-.bk-info {
-  padding: 1.6rem;
-  border-right: 1px solid var(--line);
-}
-
-.bk-who {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  color: var(--muted);
-  font-size: 0.9rem;
-}
-
-.bk-who .dot {
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: var(--red);
-}
-
-.bk-info h2 {
-  margin-top: 0.6rem;
-  font-size: 1.5rem;
-  font-weight: 600;
-  letter-spacing: -0.03em;
-}
-
-.bk-facts {
-  display: grid;
-  gap: 0.55rem;
-  margin: 1rem 0 1.2rem;
-  color: var(--muted);
-  font-size: 0.9rem;
-}
-
-.bk-facts li {
-  position: relative;
-  padding-left: 1rem;
-}
-
-.bk-facts li::before {
-  content: "";
-  position: absolute;
-  top: 0.62em;
-  left: 0;
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: var(--dim);
-}
-
-.bk-facts #bk-tz {
-  color: var(--text);
-}
-
-.bk-main {
-  min-height: 22rem;
-  padding: 1.6rem;
-}
-
-.bk-days {
-  display: flex;
-  gap: 0.6rem;
-  margin: 0.6rem 0 1.4rem;
-  padding-bottom: 0.2rem;
-  overflow-x: auto;
-}
-
-.bk-day {
-  display: grid;
-  flex: 0 0 auto;
-  gap: 0.1rem;
-  min-width: 6.6rem;
-  padding: 0.7rem 0.85rem;
-  border: 1px solid var(--line-2);
-  border-radius: 12px;
-  background: transparent;
-  color: var(--text);
-  text-align: left;
-  cursor: pointer;
-  transition: border-color 0.2s ease, background 0.2s ease;
-}
-
-.bk-day span {
-  color: var(--dim);
-  font-family: var(--mono);
-  font-size: 0.72rem;
-  text-transform: uppercase;
-}
-
-.bk-day strong {
-  font-size: 1.05rem;
-  font-weight: 600;
-}
-
-.bk-day small {
-  color: var(--muted);
-  font-size: 0.78rem;
-}
-
-.bk-day:hover {
-  border-color: var(--muted);
-}
-
-.bk-day.on {
-  border-color: var(--red);
-  background: rgba(255, 90, 78, 0.08);
-}
-
-.bk-day-label {
-  margin-bottom: 0.7rem;
-}
-
-.bk-slots {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(7.5rem, 1fr));
-  gap: 0.55rem;
-}
-
-.bk-slot {
-  padding: 0.7rem;
-  border: 1px solid var(--line-2);
-  border-radius: 10px;
-  background: var(--bg);
-  color: var(--text);
-  font-weight: 500;
-  cursor: pointer;
-  transition: border-color 0.2s ease, color 0.2s ease;
-}
-
-.bk-slot:hover {
-  border-color: var(--red);
-  color: var(--red);
-}
-
-.bk-form {
-  display: grid;
-  gap: 0.9rem;
-  max-width: 34rem;
-}
-
-.bk-form #bk-back {
-  justify-self: start;
-}
-
-.bk-picked {
-  margin-top: -0.5rem;
-  font-size: 1.15rem;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-}
-
-.bk-form label {
-  display: block;
-  color: var(--muted);
-  font-size: 0.88rem;
-}
-
-.bk-form label span {
-  color: var(--dim);
-  font-size: 0.8rem;
-}
-
-.bk-form input,
-.bk-form textarea {
+.bk-embed iframe {
   display: block;
   width: 100%;
-  margin-top: 0.35rem;
-  padding: 0.7rem 0.8rem;
-  border: 1px solid var(--line-2);
-  border-radius: 10px;
-  background: var(--bg);
-  color: var(--text);
-  font: inherit;
-  font-size: 0.95rem;
+  height: 780px;
+  border: 0;
 }
 
-.bk-form textarea {
-  resize: vertical;
-}
-
-.bk-form input:focus,
-.bk-form textarea:focus {
-  border-color: var(--red);
-  outline: none;
-}
-
-.bk-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.6rem;
-}
-
-.btn[aria-disabled="true"] {
-  opacity: 0.45;
-  cursor: not-allowed;
-  transform: none;
-}
-
-.bk-hint {
-  color: var(--red);
-  font-size: 0.85rem;
-}
-
-.bk-fine {
-  color: var(--dim);
-  font-size: 0.82rem;
-}
-
-.bk-empty h3 {
-  font-size: 1.15rem;
-  font-weight: 600;
-}
-
-.bk-empty p {
-  margin-top: 0.5rem;
+.bk-fallback {
+  margin-top: 1rem;
   color: var(--muted);
+  font-size: 0.9rem;
 }
 
 /* Responsive */
@@ -1547,13 +1339,8 @@ button {
     text-align: left;
   }
 
-  .booker {
-    grid-template-columns: 1fr;
-  }
-
-  .bk-info {
-    border-right: 0;
-    border-bottom: 1px solid var(--line);
+  .bk-embed iframe {
+    height: 1000px;
   }
 
   .facts div:nth-child(even) {

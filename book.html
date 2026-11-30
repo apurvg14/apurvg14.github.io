@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: https://aourvg.goatcounter.com; connect-src 'self' https://aourvg.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: https://aourvg.goatcounter.com; connect-src 'self' https://aourvg.goatcounter.com; frame-src https://calendar.google.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="description" content="Book a 20-minute call with Apurv Gupta." />
     <meta name="author" content="Apurv Gupta" />
@@ -19,8 +19,7 @@
 
     <script src="guard.js?v=20261127b"></script>
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="styles.css?v=20261129a" />
-    <script src="book.js?v=20261127b" defer></script>
+    <link rel="stylesheet" href="styles.css?v=20261129b" />
     <script src="script.js?v=20261127b" defer></script>
     <script src="count.js?v=20261125a" data-goatcounter="https://aourvg.goatcounter.com/count" async></script>
   </head>
@@ -48,50 +47,13 @@
       <section class="page-head">
         <p class="kicker">Book a call</p>
         <h1>Book 20 minutes</h1>
-        <p>Pick a time that works for you. Times show in your time zone, and I confirm every invite by email.</p>
+        <p>Pick an open time below. You get a calendar invite with a Google Meet link as soon as you book.</p>
       </section>
 
-      <section class="booker" aria-label="Book a time">
-        <aside class="bk-info">
-          <p class="bk-who"><span class="dot" aria-hidden="true"></span>Apurv Gupta</p>
-          <h2>20-minute call</h2>
-          <ul class="bk-facts">
-            <li>20 minutes</li>
-            <li>Video call, link sent when I confirm</li>
-            <li>Times shown in <span id="bk-tz">your time zone</span></li>
-          </ul>
-          <button type="button" class="copy" id="bk-tz-toggle">Show Eastern time</button>
-        </aside>
-
-        <div class="bk-main">
-          <div id="bk-picker">
-            <p class="meta">Choose a day</p>
-            <div class="bk-days" id="bk-days"></div>
-            <p class="meta bk-day-label" id="bk-day-label"></p>
-            <div class="bk-slots" id="bk-slots"></div>
-          </div>
-
-          <div id="bk-empty" class="bk-empty" hidden>
-            <h3>No open times right now</h3>
-            <p>Email me at <a class="link" href="mailto:apurvatwork@gmail.com">apurvatwork@gmail.com</a> and we can find a time.</p>
-          </div>
-
-          <div id="bk-form" class="bk-form" hidden>
-            <button type="button" class="copy" id="bk-back">← Pick another time</button>
-            <p class="meta">Your time</p>
-            <p class="bk-picked" id="bk-picked"></p>
-            <label>Your name<input id="bk-name" type="text" autocomplete="name" maxlength="80" /></label>
-            <label>Your email<input id="bk-email" type="email" autocomplete="email" maxlength="120" /></label>
-            <label>What would you like to discuss? <span>Optional</span><textarea id="bk-note" rows="3" maxlength="600"></textarea></label>
-            <p class="bk-hint" id="bk-hint" hidden>Add your name and a valid email first.</p>
-            <div class="bk-actions">
-              <a class="btn primary" id="bk-google" href="#" target="_blank" rel="noopener noreferrer" aria-disabled="true" data-goatcounter-click="book-google" data-goatcounter-title="Book: Google Calendar invite">Send invite with Google Calendar</a>
-              <a class="btn" id="bk-mail" href="#" aria-disabled="true" data-goatcounter-click="book-email" data-goatcounter-title="Book: email request">Email the request</a>
-            </div>
-            <p class="bk-fine">Google Calendar opens with the invite filled in. Save it there to send it to me. No Google account? Email the request instead.</p>
-          </div>
-        </div>
-      </section>
+      <div class="bk-embed">
+        <iframe src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2r2eIT85KIMYqZJCBMuntbKM4EMT4HY-I8GXvR5JK7MEn0SGwOJgBHLcAnNiUCez6TlJbiNTSM?gv=true" title="Booking calendar for a 20-minute call with Apurv Gupta" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox"></iframe>
+      </div>
+      <p class="bk-fallback">Calendar not loading? <a class="link" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2r2eIT85KIMYqZJCBMuntbKM4EMT4HY-I8GXvR5JK7MEn0SGwOJgBHLcAnNiUCez6TlJbiNTSM" target="_blank" rel="noopener noreferrer" data-goatcounter-click="book-open-google" data-goatcounter-title="Book: open Google booking page">Open the booking page</a> or email <a class="link" href="mailto:apurvatwork@gmail.com">apurvatwork@gmail.com</a>.</p>
     </main>
 
     <footer class="wrap foot">
