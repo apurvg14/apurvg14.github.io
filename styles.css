@@ -818,6 +818,15 @@ button {
   color: var(--red);
 }
 
+.links .btn.primary {
+  background: var(--text);
+  color: var(--bg);
+}
+
+.links .btn.primary:hover {
+  border-color: var(--text);
+}
+
 /* Footer */
 
 .foot {
