@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: https://aourvg.goatcounter.com; connect-src 'self' https://aourvg.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="description" content="Book a 20-minute call with Apurv Gupta." />
+    <meta name="author" content="Apurv Gupta" />
+    <meta name="theme-color" content="#0b0c10" />
+    <meta property="og:title" content="Book a call | Apurv Gupta" />
+    <meta property="og:description" content="Pick a 20-minute slot for a video call with Apurv Gupta." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://apurvg14.github.io/book.html" />
+    <meta property="og:image" content="https://apurvg14.github.io/assets/social-card.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://apurvg14.github.io/book.html" />
+    <title>Book a call | Apurv Gupta</title>
+
+    <script src="guard.js?v=20261127b"></script>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css?v=20261129a" />
+    <script src="book.js?v=20261127b" defer></script>
+    <script src="script.js?v=20261127b" defer></script>
+    <script src="count.js?v=20261125a" data-goatcounter="https://aourvg.goatcounter.com/count" async></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top">
+      <div class="wrap top-inner">
+        <a class="mark" href="index.html" aria-label="Apurv Gupta, home"><span class="dot" aria-hidden="true"></span>Apurv Gupta</a>
+        <nav class="nav" id="site-nav" aria-label="Main">
+          <a href="index.html#work">Work</a>
+          <a href="index.html#research">Research</a>
+          <a href="index.html#path">Career</a>
+          <a href="index.html#outside">Outside</a>
+          <a href="resume.html">Résumé</a>
+          <a href="book.html" aria-current="page">Book a call</a>
+        </nav>
+        <div class="top-tools">
+          <a class="pill" href="mailto:apurvatwork@gmail.com" data-goatcounter-click="email-header" data-goatcounter-title="Email (header)">Email me</a>
+          <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="wrap book">
+      <section class="page-head">
+        <p class="kicker">Book a call</p>
+        <h1>Book 20 minutes</h1>
+        <p>Pick a time that works for you. Times show in your time zone, and I confirm every invite by email.</p>
+      </section>
+
+      <section class="booker" aria-label="Book a time">
+        <aside class="bk-info">
+          <p class="bk-who"><span class="dot" aria-hidden="true"></span>Apurv Gupta</p>
+          <h2>20-minute call</h2>
+          <ul class="bk-facts">
+            <li>20 minutes</li>
+            <li>Video call, link sent when I confirm</li>
+            <li>Times shown in <span id="bk-tz">your time zone</span></li>
+          </ul>
+          <button type="button" class="copy" id="bk-tz-toggle">Show Eastern time</button>
+        </aside>
+
+        <div class="bk-main">
+          <div id="bk-picker">
+            <p class="meta">Choose a day</p>
+            <div class="bk-days" id="bk-days"></div>
+            <p class="meta bk-day-label" id="bk-day-label"></p>
+            <div class="bk-slots" id="bk-slots"></div>
+          </div>
+
+          <div id="bk-empty" class="bk-empty" hidden>
+            <h3>No open times right now</h3>
+            <p>Email me at <a class="link" href="mailto:apurvatwork@gmail.com">apurvatwork@gmail.com</a> and we can find a time.</p>
+          </div>
+
+          <div id="bk-form" class="bk-form" hidden>
+            <button type="button" class="copy" id="bk-back">← Pick another time</button>
+            <p class="meta">Your time</p>
+            <p class="bk-picked" id="bk-picked"></p>
+            <label>Your name<input id="bk-name" type="text" autocomplete="name" maxlength="80" /></label>
+            <label>Your email<input id="bk-email" type="email" autocomplete="email" maxlength="120" /></label>
+            <label>What would you like to discuss? <span>Optional</span><textarea id="bk-note" rows="3" maxlength="600"></textarea></label>
+            <p class="bk-hint" id="bk-hint" hidden>Add your name and a valid email first.</p>
+            <div class="bk-actions">
+              <a class="btn primary" id="bk-google" href="#" target="_blank" rel="noopener noreferrer" aria-disabled="true" data-goatcounter-click="book-google" data-goatcounter-title="Book: Google Calendar invite">Send invite with Google Calendar</a>
+              <a class="btn" id="bk-mail" href="#" aria-disabled="true" data-goatcounter-click="book-email" data-goatcounter-title="Book: email request">Email the request</a>
+            </div>
+            <p class="bk-fine">Google Calendar opens with the invite filled in. Save it there to send it to me. No Google account? Email the request instead.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="wrap foot">
+      <span>© <span data-year>2026</span> Apurv Gupta</span>
+      <nav aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Résumé</a>
+        <a href="book.html">Book a call</a>
+        <a href="photography.html">Photography</a>
+        <a href="games.html">Games</a>
+        <a href="llms.txt" title="A plain-text profile for AI assistants and agents" data-goatcounter-click="llms-txt" data-goatcounter-title="llms.txt">llms.txt</a>
+      </nav>
+    </footer>
+  </body>
+</html>
